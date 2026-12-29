@@ -5,14 +5,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B+%C2%B7+%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%98%89%E5%AE%87;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
+      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B+%C2%B7+%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%98%89%E5%AE%87;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
+      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B+%C2%B7+%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E9%99%88%E5%98%89%E5%AE%87;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Chen+Jiayu+%F0%9F%91%8B;Student+%26+Developer+from+Nanjing%2C+China+%F0%9F%93%8D;Exploring+Web+Dev%2C+Open+Source+%26+AI+Tools+%E2%9C%A8"
       alt="Typing SVG"
     />
   </picture>
