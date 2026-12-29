@@ -48,14 +48,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,vite,nodejs,git,github,vscode&theme=dark"
+      srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Cvue%2Creact%2Cvite%2Cnodejs%2Cgit%2Cgithub%2Cvscode&theme=dark"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,vite,nodejs,git,github,vscode&theme=light"
+      srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Cvue%2Creact%2Cvite%2Cnodejs%2Cgit%2Cgithub%2Cvscode&theme=light"
     />
     <img
-      src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,vite,nodejs,git,github,vscode&theme=light"
+      src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Cvue%2Creact%2Cvite%2Cnodejs%2Cgit%2Cgithub%2Cvscode&theme=light"
       alt="Tech Stack"
     />
   </picture>
@@ -70,15 +70,15 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-readme-stats.vercel.app/api?username=Jeremychen03&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117"
+        srcset="https://github-readme-stats-fast.vercel.app/api?username=Jeremychen03&show_icons=true&theme=github_dark&border_color=30363d&border_radius=8&bg_color=0d1117"
       />
       <source
         media="(prefers-color-scheme: light)"
-        srcset="https://github-readme-stats.vercel.app/api?username=Jeremychen03&show_icons=true&theme=default&hide_border=true&bg_color=ffffff"
+        srcset="https://github-readme-stats-fast.vercel.app/api?username=Jeremychen03&show_icons=true&theme=default&border_color=d0d7de&border_radius=8&bg_color=ffffff"
       />
       <img
         height="165"
-        src="https://github-readme-stats.vercel.app/api?username=Jeremychen03&show_icons=true&theme=default&hide_border=true&bg_color=ffffff"
+        src="https://github-readme-stats-fast.vercel.app/api?username=Jeremychen03&show_icons=true&theme=default&border_color=d0d7de&border_radius=8&bg_color=ffffff"
         alt="Jeremychen03's GitHub Stats"
       />
     </picture>
@@ -87,15 +87,15 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://streak-stats.demolab.com?user=Jeremychen03&theme=github-dark-blue&hide_border=true&background=0D1117"
+        srcset="https://streak-stats.demolab.com?user=Jeremychen03&theme=github-dark-blue&border=30363D&border_radius=8&background=0D1117"
       />
       <source
         media="(prefers-color-scheme: light)"
-        srcset="https://streak-stats.demolab.com?user=Jeremychen03&theme=default&hide_border=true&background=FFFFFF"
+        srcset="https://streak-stats.demolab.com?user=Jeremychen03&theme=default&border=D0D7DE&border_radius=8&background=FFFFFF"
       />
       <img
         height="165"
-        src="https://streak-stats.demolab.com?user=Jeremychen03&theme=default&hide_border=true&background=FFFFFF"
+        src="https://streak-stats.demolab.com?user=Jeremychen03&theme=default&border=D0D7DE&border_radius=8&background=FFFFFF"
         alt="Jeremychen03's GitHub Streak"
       />
     </picture>
